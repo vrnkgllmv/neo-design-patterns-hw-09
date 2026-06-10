@@ -1,0 +1,15 @@
+{
+  "name": "neo-design-patterns-hw-09",
+  "version": "1.0.0",
+  "description": "Export user statistics using the Template Method pattern",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "npx ts-node src/main.ts",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
