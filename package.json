@@ -5,6 +5,7 @@
   "main": "dist/main.js",
   "scripts": {
     "start": "npx ts-node src/main.ts",
+    "start:iterate": "npx ts-node src/main-iterate.ts",
     "build": "tsc"
   },
   "devDependencies": {
